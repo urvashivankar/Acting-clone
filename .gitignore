@@ -1,0 +1,24 @@
+# Ignore virtual environments
+venv/
+.env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore large binary/model files
+*.dll
+*.so
+*.pkl
+*.h5
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs and temp files
+*.log
+*.tmp
